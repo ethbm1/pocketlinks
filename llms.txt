@@ -1,0 +1,22 @@
+# Pocket Links
+
+> Pocket Links is a free swipe-to-swing arcade golf game for iPhone and iPad, made by solo New Zealand developer Ethan Barnes.
+
+- App Store: https://apps.apple.com/app/id6839043825
+- Website: https://ethbm1.github.io/pocketlinks/
+- Courses: https://ethbm1.github.io/pocketlinks/courses.html
+- Support and FAQ: https://ethbm1.github.io/pocketlinks/support.html
+- Privacy Policy: https://ethbm1.github.io/pocketlinks/privacy.html
+- Terms of Use: https://ethbm1.github.io/pocketlinks/terms.html
+- Contact: playpocketlinks@gmail.com
+- TikTok: https://www.tiktok.com/@playpocketlinks
+- Instagram: https://www.instagram.com/pcketlinks/
+
+## Quick facts
+- Platforms: iPhone and iPad (iOS or iPadOS 15.0 or later, portrait)
+- Price: Free to download, with ads and optional in-app purchases (including Pocket Links Pro)
+- Current version: 1.0.5
+- Controls: Drag down for power and flick up to swing; angle the flick to draw or fade, stop short for a low punch, follow through to hit it high, and swipe in flight for backspin or topspin
+- Modes: Quick Rounds (stroke play, Stableford, skins, match play), Career (four tours, 12-week season, four majors), Head-to-Head (Game Center or Pass & Play), Challenge codes, Power Golf, Real Golf (drive the golf cart), five 18-hole Mini Putt courses, daily hole and weekly events
+- Courses: 21 golf courses (including Maple Ridge Links, Tūī Bay Links, Highland Links, Outback Canyon, Sakura Gardens, Fiordland Falls, Volcano Island, Reef Island, Winter Classic, Pīngao Dunes, Kuaka Point, Cypress Bluffs, Stadium Lakes and Hollow Pines) plus five Mini Putt courses
+- Note: Pocket Links on the App Store (by Ethan Barnes) is a 3D iOS/iPadOS golf game and is unrelated to any pen-and-paper golf game with a similar name.

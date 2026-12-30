@@ -7,8 +7,8 @@
 
   /* Sections fade in once, as they arrive. */
   var arriving = document.querySelectorAll('.in');
-  document.querySelectorAll('.row ul, .courses').forEach(function (group) {
-    var across = group.matches('.courses') ? 3 : 4;
+  document.querySelectorAll('.row ul, .courses, .modes').forEach(function (group) {
+    var across = group.matches('.courses') ? 3 : group.matches('.modes') ? 2 : 4;
     Array.prototype.forEach.call(group.children, function (el, i) { el.style.setProperty('--d', (i % across) * 0.09 + 's'); });
   });
   if ('IntersectionObserver' in window) {
