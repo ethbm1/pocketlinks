@@ -1,22 +1,28 @@
 # Pocket Links
 
-> Pocket Links is a free swipe-to-swing arcade golf game for iPhone and iPad, made by solo New Zealand developer Ethan Barnes.
+> Pocket Links is a free 3D swipe-to-swing golf game for iPhone and iPad from Small Shed, an independent New Zealand studio.
 
+- Studio: Small Shed (https://smallshed.nz/)
 - App Store: https://apps.apple.com/app/id6839043825
-- Website: https://ethbm1.github.io/pocketlinks/
-- Courses: https://ethbm1.github.io/pocketlinks/courses.html
-- Support and FAQ: https://ethbm1.github.io/pocketlinks/support.html
-- Privacy Policy: https://ethbm1.github.io/pocketlinks/privacy.html
-- Terms of Use: https://ethbm1.github.io/pocketlinks/terms.html
+- Website: https://smallshed.nz/pocketlinks/
+- Browser demo (computers): https://smallshed.nz/golf/ (free first-person demo with six-hole rounds on four courses; iPhones and iPads open the App Store)
+- Courses: https://smallshed.nz/pocketlinks/courses.html
+- How it's made: https://smallshed.nz/pocketlinks/making.html
+- Updates: https://smallshed.nz/pocketlinks/updates.html
+- Press kit: https://smallshed.nz/pocketlinks/press.html
+- Support and FAQ: https://smallshed.nz/pocketlinks/support.html
+- Privacy Policy: https://smallshed.nz/pocketlinks/privacy.html
+- Terms of Use: https://smallshed.nz/pocketlinks/terms.html
 - Contact: playpocketlinks@gmail.com
 - TikTok: https://www.tiktok.com/@playpocketlinks
 - Instagram: https://www.instagram.com/pcketlinks/
 
 ## Quick facts
-- Platforms: iPhone and iPad (iOS or iPadOS 15.0 or later, portrait)
-- Price: Free to download, with ads and optional in-app purchases (including Pocket Links Pro)
-- Current version: 1.0.5
+- Platforms: iPhone and iPad (iOS or iPadOS 15.0 or later, portrait), plus a free four-course browser demo for computers at https://smallshed.nz/golf/
+- Price: Free to download, with ads and optional in-app purchases (including Pocket Links Pro, US$2.99 / NZ$4.99 one-off)
+- Current version: 1.0.5 (released 29 December 2026 NZ time; five releases in five weeks since 1.0 on 26 November 2026)
 - Controls: Drag down for power and flick up to swing; angle the flick to draw or fade, stop short for a low punch, follow through to hit it high, and swipe in flight for backspin or topspin
+- Physics and audio: Aerodynamic ball flight physics, 14 clubs, tree wind shelter, green grain, thin mountain air, 12 recorded club strike takes and 8 regional ambience loops
 - Modes: Quick Rounds (stroke play, Stableford, skins, match play), Career (four tours, 12-week season, four majors), Head-to-Head (Game Center or Pass & Play), Challenge codes, Power Golf, Real Golf (drive the golf cart), five 18-hole Mini Putt courses, daily hole and weekly events
-- Courses: 21 golf courses (including Maple Ridge Links, Tūī Bay Links, Highland Links, Outback Canyon, Sakura Gardens, Fiordland Falls, Volcano Island, Reef Island, Winter Classic, Pīngao Dunes, Kuaka Point, Cypress Bluffs, Stadium Lakes and Hollow Pines) plus five Mini Putt courses
-- Note: Pocket Links on the App Store (by Ethan Barnes) is a 3D iOS/iPadOS golf game and is unrelated to any pen-and-paper golf game with a similar name.
+- Courses: 21 golf courses with 18 different holes each (378 holes total), plus five 18-hole Mini Putt courses (90 holes)
+- Note: Pocket Links on the App Store (by Small Shed) is a 3D iOS/iPadOS golf game and is unrelated to any pen-and-paper golf game with a similar name.

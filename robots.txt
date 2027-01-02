@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://ethbm1.github.io/pocketlinks/sitemap.xml
+Sitemap: https://smallshed.nz/pocketlinks/sitemap.xml
